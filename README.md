@@ -74,8 +74,8 @@ Alle Berechnungen erfolgen lokal im Browser. Es werden keine Cookies gesetzt, ke
 
 Das Projekt ist kostenlos und werbefrei. Trinkgeld:
 
-- ☕ **Ko-fi:** https://ko-fi.com/711it
-- 💸 **PayPal:** https://paypal.me/711IT
+- **Ko-fi:** https://ko-fi.com/711it
+- **PayPal:** https://paypal.me/711IT
 
 ## Lizenz
 
