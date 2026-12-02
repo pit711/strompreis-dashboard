@@ -1,6 +1,6 @@
 # Strompreis-Dashboard
 
-Einseitiges HTML-Dashboard für **Day-Ahead Strompreise DE-LU** (EPEX Spot) mit realistischer Endpreis-Berechnung inklusive Netzentgelten, Steuern und Umlagen. Kein Build, kein Server, keine Anmeldung – einfach `index.html` im Browser öffnen.
+Einseitiges HTML-Dashboard für **Day-Ahead Strompreise DE-LU** (EPEX Spot) mit Endpreis-Berechnung inklusive Netzentgelten, Steuern und Umlagen. Kein Build, kein Server, keine Anmeldung – `index.html` im Browser öffnen.
 
 ![single-file](https://img.shields.io/badge/single--file-HTML-blue) ![data](https://img.shields.io/badge/data-a%C3%9Fttar%20API-orange) ![license](https://img.shields.io/badge/license-MIT-green)
 
@@ -11,7 +11,7 @@ Einseitiges HTML-Dashboard für **Day-Ahead Strompreise DE-LU** (EPEX Spot) mit 
 
 - **Live Day-Ahead Preise** von der [aWATTar API](https://www.awattar.de/services/api) (EPEX Spot DE-LU)
 - **Tages-** und **Wochenansicht** mit Navigation (vor/zurück)
-- **Vollständige Endpreis-Berechnung** aus:
+- **Endpreis-Berechnung** aus:
   - EPEX Spot-Preis (stündlich)
   - Netzentgelt des gewählten Verteilnetzbetreibers
   - Stromsteuer (2,05 ct/kWh)
@@ -41,14 +41,14 @@ Die aWATTar API ist frei zugänglich (kein Key nötig), Preise werden stündlich
 
 ## Genauigkeit
 
-Die Endpreis-Berechnung ist eine **gute Schätzung** für dynamische Tarife (z. B. Tibber, aWATTar, Octopus, Rabot Charge) auf Basis typischer Haushaltskunden-Konditionen. Abweichungen von wenigen Cent je kWh sind normal, weil:
+Die Endpreis-Berechnung ist eine **Schätzung** für dynamische Tarife (z. B. Tibber, aWATTar, Octopus, Rabot Charge) auf Basis typischer Haushaltskunden-Konditionen. Abweichungen von wenigen Cent je kWh sind normal, weil:
 
 - Konzessionsabgabe je nach Gemeindegröße zwischen 1,32 und 2,39 ct/kWh variiert
 - Messstellenbetrieb anbieterabhängig ist
 - Manche Tarife feste Aufschläge auf den Spot-Preis haben
 - Bilanzkreismanagement und Vertriebsmarge individuell sind
 
-Für die **vergleichende Einordnung günstig/mittel/teuer** reicht die Genauigkeit allemal.
+Für die **vergleichende Einordnung günstig/mittel/teuer** reicht die Genauigkeit.
 
 ## Technik
 
@@ -70,9 +70,9 @@ Keine Anlage-, Energie- oder Steuerberatung. Alle Preisbestandteile sind öffent
 
 Alle Berechnungen erfolgen lokal im Browser. Es werden keine Cookies gesetzt, kein Tracking eingesetzt und keine externen Dienste (außer der aWATTar API für die Preisdaten) geladen. Google Fonts und ähnliche externe Ressourcen werden **nicht** eingebunden (DSGVO-konform).
 
-## Unterstützen
+## Unterstützung
 
-Das Projekt ist kostenlos und werbefrei. Wenn es dir hilft, hält ein kleines Trinkgeld es am Leben:
+Das Projekt ist kostenlos und werbefrei. Trinkgeld:
 
 - ☕ **Ko-fi:** https://ko-fi.com/711it
 - 💸 **PayPal:** https://paypal.me/711IT
